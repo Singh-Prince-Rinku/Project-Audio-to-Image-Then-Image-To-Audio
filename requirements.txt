@@ -1,0 +1,9 @@
+librosa>=0.10.0
+matplotlib>=3.5.0
+numpy>=1.21.0
+pydub>=0.25.1
+soundfile>=0.10.0
+psutil>=5.8.0
+tqdm>=4.64.0
+scipy>=1.8.0
+noisereduce>=2.0.0
